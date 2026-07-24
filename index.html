@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Тунду · Кыргыз тилин оңой жана кызыктуу үйрөн</title>
+<meta name="description" content="Тунду — Кыргыз тилин A1деён B1 деңгээлине чейин үйрөтүүчү интерактивдүү платформа: сабактар, сөздүк, грамматика, тесттер жана оюндар.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Тунду · Кыргыз тилин үйрөн">
+<meta property="og:description" content="Интерактивдүү сабактар, сөздүк жана тесттер менен кыргыз тилин үйрөн.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ky_KG">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Тунду — Кыргыз тилин үйрөнүү платформасы",
+  "description": "Кыргыз тилин A1деён B1 деңгээлине чейин үйрөтүүчү онлайн платформа",
+  "inLanguage": "ky"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+
+<!-- ================= ЖҮГҮРТКҮ / LOADER ================= -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="loader__tunduk" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="46" class="loader__ring"/>
+    <g class="loader__spokes">
+      <line x1="60" y1="14" x2="60" y2="106"/>
+      <line x1="14" y1="60" x2="106" y2="60"/>
+      <line x1="26" y1="26" x2="94" y2="94"/>
+      <line x1="94" y1="26" x2="26" y2="94"/>
+    </g>
+  </svg>
+</div>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner container">
+    <a href="#top" class="brand">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M20 5 L20 35 M5 20 L35 20 M9 9 L31 31 M31 9 L9 31" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      <span>Тунду</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#hero" class="active">Башкы бет</a>
+      <a href="#sabaktar">Сабактар</a>
+      <a href="#grammatika">Грамматика</a>
+      <a href="#sozduk">Сөздүк</a>
+      <a href="#testter">Тесттер</a>
+      <a href="#oyundar">Оюндар</a>
+      <a href="#video">Видео</a>
+      <a href="#baylanysh">Байланыш</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Кара/жарык темасын которуу" title="Темасы">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="#kabinet" class="btn btn--ghost btn--sm hide-mobile">Кирүү</a>
+      <a href="#sabaktar" class="btn btn--primary btn--sm">Азыр башта</a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero__ornament-bg" aria-hidden="true"></div>
+  <div class="container hero__grid">
+    <div class="hero__text reveal">
+      <p class="eyebrow"><i class="fa-solid fa-mountain-sun"></i> A1 → B1 деңгээлдер · толугу менен акысыз</p>
+      <h1>Кыргыз тилин <span class="text-gradient">оңой жана кызыктуу</span> үйрөн</h1>
+      <p class="hero__lead">Тунду — сабактар, интерактивдүү сөздүк, грамматика жана оюндар аркылуу кыргыз тилин үйрөтүүчү заманбап платформа. Тоолор ыраазы болсун десеңиз, тилибизди сактайлы.</p>
+      <div class="hero__cta">
+        <a href="#sabaktar" class="btn btn--primary btn--lg">
+          <i class="fa-solid fa-play"></i> Азыр башта
+        </a>
+        <a href="#video" class="btn btn--outline btn--lg">
+          <i class="fa-regular fa-circle-play"></i> Видео көрүү
+        </a>
+      </div>
+      <div class="hero__stats">
+        <div><strong>18+</strong><span>Сабак</span></div>
+        <div><strong>1200+</strong><span>Сөз</span></div>
+        <div><strong>3</strong><span>Деңгээл</span></div>
+        <div><strong>5</strong><span>Оюн</span></div>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal" aria-hidden="true">
+      <div class="glass-card hero__card">
+        <svg class="tunduk-hero" viewBox="0 0 300 300">
+          <circle cx="150" cy="150" r="120" class="tunduk-hero__ring"/>
+          <circle cx="150" cy="150" r="90" class="tunduk-hero__ring tunduk-hero__ring--2"/>
+          <g class="tunduk-hero__spokes">
+            <line x1="150" y1="30" x2="150" y2="270"/>
+            <line x1="30" y1="150" x2="270" y2="150"/>
+            <line x1="56" y1="56" x2="244" y2="244"/>
+            <line x1="244" y1="56" x2="56" y2="244"/>
+            <line x1="150" y1="60" x2="93" y2="93"/>
+            <line x1="150" y1="60" x2="207" y2="93"/>
+            <line x1="150" y1="240" x2="93" y2="207"/>
+            <line x1="150" y1="240" x2="207" y2="207"/>
+          </g>
+          <circle cx="150" cy="150" r="10" class="tunduk-hero__center"/>
+        </svg>
+        <svg class="hero__mountains" viewBox="0 0 300 120" preserveAspectRatio="none">
+          <path d="M0,120 L40,55 L75,90 L110,35 L150,80 L190,25 L230,75 L270,45 L300,120 Z" class="mountain mountain--back"/>
+          <path d="M0,120 L55,75 L95,105 L140,60 L185,100 L230,65 L270,95 L300,70 L300,120 Z" class="mountain mountain--front"/>
+        </svg>
+      </div>
+      <span class="badge-float badge-float--1"><i class="fa-solid fa-fire"></i> 7 күндүк streak</span>
+      <span class="badge-float badge-float--2"><i class="fa-solid fa-star"></i> 240 упай</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= САБАКТАР ================= -->
+<section class="section" id="sabaktar">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Окуу жолу</p>
+    <h2 class="section__title">Деңгээл боюнча сабактар</h2>
+    <p class="section__lead">Тил үйрөнүүнү үч тепкичке бөлдүк — ар бир деңгээл өзүнчө теория, мисал, аудио жана практика менен камсыздалган.</p>
+
+    <div class="tabs" id="levelTabs">
+      <button class="tab active" data-level="a1">A1 · Баштапкы</button>
+      <button class="tab" data-level="a2">A2 · Орто-баштапкы</button>
+      <button class="tab" data-level="b1">B1 · Эркин</button>
+    </div>
+
+    <div class="lesson-grid" id="lessonGrid">
+      <!-- JS менен толтурулат -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= ГРАММАТИКА ================= -->
+<section class="section section--alt" id="grammatika">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Түзүлүш</p>
+    <h2 class="section__title">Грамматика бөлүмдөрү</h2>
+    <p class="section__lead">Ар бир бөлүктө эреже, мисал, таблица жана машыгуу бар. Бөлүмдү басып ачыңыз.</p>
+
+    <div class="accordion" id="grammarAccordion">
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-cube"></i> Зат атооч</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Зат атооч — предметтин, кубулуштун атын билдирген сөз түркүмү. Жөндөмө жана таандык мүчөлөр менен өзгөрөт.</p>
+          <table class="mini-table">
+            <thead><tr><th>Жөндөмө</th><th>Мисал</th></tr></thead>
+            <tbody>
+              <tr><td>Атооч</td><td>китеп</td></tr>
+              <tr><td>Илик</td><td>китептин</td></tr>
+              <tr><td>Барыш</td><td>китепке</td></tr>
+              <tr><td>Табыш</td><td>китепти</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-palette"></i> Сын атооч</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Сын атооч предметтин сын-сыпатын билдирет: <em>кызыл, чоң, ак көңүл</em>. Даражалары бар: жөнөкөй, күчөтүлгөн, кыскартылган.</p>
+          <table class="mini-table">
+            <thead><tr><th>Даража</th><th>Мисал</th></tr></thead>
+            <tbody>
+              <tr><td>Жөнөкөй</td><td>кызыл</td></tr>
+              <tr><td>Күчөтүлгөн</td><td>кыпкызыл</td></tr>
+              <tr><td>Салыштыруу</td><td>кызылыраак</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-hashtag"></i> Сан атооч</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Сан атооч сандык маанини билдирет: эсептик (<em>бир, эки</em>), иреттик (<em>биринчи, экинчи</em>), болжолдук (<em>ондогон</em>).</p>
+        </div>
+      </div>
+
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-user"></i> Ат атооч</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Ат атооч зат жана сын атоочтун ордун алмаштырат: <em>мен, сен, ал, биз, силер, алар</em>.</p>
+        </div>
+      </div>
+
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-bolt"></i> Этиш</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Этиш кыймыл-аракетти билдирет, чак жана жак боюнча өзгөрөт.</p>
+          <table class="mini-table">
+            <thead><tr><th>Чак</th><th>Мисал (бар-)</th></tr></thead>
+            <tbody>
+              <tr><td>Учур чак</td><td>барат</td></tr>
+              <tr><td>Өткөн чак</td><td>барды</td></tr>
+              <tr><td>Келер чак</td><td>барат / барат эле</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="accordion__item">
+        <button class="accordion__head">
+          <span><i class="fa-solid fa-clock"></i> Тактооч, жактар жана чактар</span><i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="accordion__body">
+          <p><strong>Эреже:</strong> Тактооч кыймыл-аракеттин, сын-сыпаттын өтүшүн, деңгээлин билдирет: <em>тез, жай, өтө</em>. Жактар (мен/сен/ал ж.б.) этиштин мүчөлөрүн аныктайт.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= СӨЗДҮК ================= -->
+<section class="section" id="sozduk">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Издөө</p>
+    <h2 class="section__title">Интерактивдүү сөздүк</h2>
+    <p class="section__lead">Кыргызча сөздү издеп, англисче жана орусча котормосун, транскрипциясын көрүп, үнүн уга аласыз.</p>
+
+    <div class="dict">
+      <div class="dict__search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="dictInput" placeholder="Сөз издөө: мис. салам, тоо, китеп..." autocomplete="off">
+      </div>
+      <div class="dict__results" id="dictResults"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ТЕСТТЕР ================= -->
+<section class="section section--alt" id="testter">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Билимиңди тескер</p>
+    <h2 class="section__title">Интерактивдүү тест</h2>
+    <p class="section__lead">Multiple choice, туура/туура эмес жана бош орунду толтуруу форматтары. Жооп берип, дароо упай ал.</p>
+
+    <div class="quiz glass-card" id="quiz">
+      <div class="quiz__progress"><div class="quiz__progress-bar" id="quizProgress"></div></div>
+      <div class="quiz__body" id="quizBody"></div>
+      <div class="quiz__footer">
+        <span id="quizCounter">1 / 5</span>
+        <button class="btn btn--primary btn--sm" id="quizNext">Кийинки <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ОЮНДАР ================= -->
+<section class="section" id="oyundar">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Ойноп үйрөн</p>
+    <h2 class="section__title">Тил үйрөнүү оюндары</h2>
+    <p class="section__lead">Flash Cards оюну толук иштейт — башкаларын жакында толуктайбыз.</p>
+
+    <div class="games-grid">
+      <div class="game-card game-card--active" data-game="flashcards">
+        <i class="fa-solid fa-layer-group"></i>
+        <h3>Flash Cards</h3>
+        <p>Картаны басып, сөздүн котормосун көр</p>
+        <span class="tag tag--live">Ойноого болот</span>
+      </div>
+      <div class="game-card" data-game="memory">
+        <i class="fa-solid fa-brain"></i>
+        <h3>Memory Game</h3>
+        <p>Жуп сөздөрдү тап</p>
+        <span class="tag">Жакында</span>
+      </div>
+      <div class="game-card" data-game="wordfind">
+        <i class="fa-solid fa-magnifying-glass-plus"></i>
+        <h3>Сөз табуу</h3>
+        <p>Тамгалардын ичинен сөз тап</p>
+        <span class="tag">Жакында</span>
+      </div>
+      <div class="game-card" data-game="letters">
+        <i class="fa-solid fa-arrow-down-a-z"></i>
+        <h3>Тамгаларды тизүү</h3>
+        <p>Аралашкан тамгаларды туура иреттеп сөз жаса</p>
+        <span class="tag">Жакында</span>
+      </div>
+      <div class="game-card" data-game="viktorina">
+        <i class="fa-solid fa-trophy"></i>
+        <h3>Викторина</h3>
+        <p>Убакытка каршы билимиңди сына</p>
+        <span class="tag">Жакында</span>
+      </div>
+    </div>
+
+    <div class="flashcard-zone glass-card" id="flashcardZone">
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard__face flashcard__face--front" id="fcFront">салам</div>
+        <div class="flashcard__face flashcard__face--back" id="fcBack">hello / привет</div>
+      </div>
+      <div class="flashcard__controls">
+        <button class="btn btn--ghost btn--sm" id="fcPrev"><i class="fa-solid fa-arrow-left"></i></button>
+        <span id="fcCounter">1 / 8</span>
+        <button class="btn btn--ghost btn--sm" id="fcNext"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ВИДЕО ================= -->
+<section class="section section--alt" id="video">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Көрүп үйрөн</p>
+    <h2 class="section__title">Видео сабактар</h2>
+    <div class="video-grid">
+      <article class="video-card">
+        <div class="video-card__thumb"><i class="fa-solid fa-play"></i><span class="video-card__len">04:12</span></div>
+        <h4>Кыргыз алфавити</h4><p>A1 · Негиздер</p>
+      </article>
+      <article class="video-card">
+        <div class="video-card__thumb"><i class="fa-solid fa-play"></i><span class="video-card__len">06:40</span></div>
+        <h4>Саламдашуу сөздөрү</h4><p>A1 · Диалог</p>
+      </article>
+      <article class="video-card">
+        <div class="video-card__thumb"><i class="fa-solid fa-play"></i><span class="video-card__len">05:55</span></div>
+        <h4>Соода жасоо</h4><p>A2 · Күнүмдүк</p>
+      </article>
+      <article class="video-card">
+        <div class="video-card__thumb"><i class="fa-solid fa-play"></i><span class="video-card__len">08:20</span></div>
+        <h4>Эркин диалог</h4><p>B1 · Сүйлөшүү</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ЖАҢЫЛЫКТАР ================= -->
+<section class="section" id="jangylyktar">
+  <div class="container">
+    <p class="eyebrow eyebrow--center">Блог</p>
+    <h2 class="section__title">Жаңылыктар жана макалалар</h2>
+    <div class="blog-grid">
+      <article class="blog-card">
+        <span class="blog-card__date">12-июнь, 2026</span>
+        <h4>Кыргыз тилиндеги 10 кызыктуу макал</h4>
+        <p>Элдик макал-лакаптардын мааниси жана колдонулушу жөнүндө.</p>
+        <a href="#" class="blog-card__link">Окуу <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="blog-card">
+        <span class="blog-card__date">2-июнь, 2026</span>
+        <h4>Жаңы деңгээл: B1 сабактары кошулду</h4>
+        <p>Эркин сүйлөшүү жана диалогдорго багытталган жаңы курс.</p>
+        <a href="#" class="blog-card__link">Окуу <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+      <article class="blog-card">
+        <span class="blog-card__date">20-май, 2026</span>
+        <h4>Тил үйрөнүүдө 7 пайдалуу адат</h4>
+        <p>Күнүмдүк 15 мүнөт менен прогресс кантип өсөт.</p>
+        <a href="#" class="blog-card__link">Окуу <i class="fa-solid fa-arrow-right"></i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= КАБИНЕТ / ЛИДЕРБОРД / СЕРТИФИКАТ ================= -->
+<section class="section section--alt" id="kabinet">
+  <div class="container split">
+    <div class="glass-card kabinet-card">
+      <h3><i class="fa-solid fa-id-card"></i> Колдонуучунун кабинети</h3>
+      <div class="kabinet-progress">
+        <div class="kabinet-row"><span>A1 деңгээл</span><div class="bar"><i style="width:80%"></i></div><b>80%</b></div>
+        <div class="kabinet-row"><span>A2 деңгээл</span><div class="bar"><i style="width:45%"></i></div><b>45%</b></div>
+        <div class="kabinet-row"><span>B1 деңгээл</span><div class="bar"><i style="width:10%"></i></div><b>10%</b></div>
+      </div>
+      <div class="kabinet-meta">
+        <span><i class="fa-solid fa-star"></i> 240 упай</span>
+        <span><i class="fa-solid fa-book"></i> 6 сабак бүттү</span>
+      </div>
+      <a href="#" class="btn btn--outline btn--sm">Каттоо / Кирүү</a>
+    </div>
+
+    <div class="glass-card leaderboard-card">
+      <h3><i class="fa-solid fa-ranking-star"></i> Leaderboard</h3>
+      <ol class="leaderboard-list">
+        <li><span class="rank rank--1">1</span> Айнура Т. <b>1240 упай</b></li>
+        <li><span class="rank rank--2">2</span> Бекзат У. <b>1105 упай</b></li>
+        <li><span class="rank rank--3">3</span> Нурбек К. <b>980 упай</b></li>
+        <li><span class="rank">4</span> Салтанат А. <b>860 упай</b></li>
+        <li><span class="rank">5</span> Жамиля С. <b>790 упай</b></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="cert-banner glass-card">
+      <div>
+        <h3><i class="fa-solid fa-certificate"></i> Курсту бүтүп, сертификат ал</h3>
+        <p>Ар бир деңгээлди аяктаганда PDF сертификат түзүлөт — портфолиоңо кош.</p>
+      </div>
+      <a href="#" class="btn btn--primary">Үлгүнү көрүү</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= БАЙЛАНЫШ ================= -->
+<section class="section" id="baylanysh">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Байланыш</p>
+      <h2 class="section__title" style="text-align:left">Суроолоруңуз барбы?</h2>
+      <p class="section__lead" style="margin:0 0 24px">Бизге жазыңыз — жооп берүүгө даярбыз.</p>
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Атыңыз" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="4" placeholder="Билдирүү" required></textarea>
+        <button type="submit" class="btn btn--primary">Жиберүү <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <div class="glass-card"><i class="fa-solid fa-envelope"></i><div><b>Email</b><span>salam@tunduk.kg</span></div></div>
+      <div class="glass-card"><i class="fa-solid fa-phone"></i><div><b>Телефон</b><span>+996 700 00 00 00</span></div></div>
+      <div class="glass-card"><i class="fa-solid fa-location-dot"></i><div><b>Дарек</b><span>Бишкек шаары, Кыргызстан</span></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="brand brand--footer">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 5 L20 35 M5 20 L35 20 M9 9 L31 31 M31 9 L9 31" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span>Тунду</span>
+      </a>
+      <p>Кыргыз тилин үйрөнүү үчүн заманбап платформа.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div>
+      <h5>Окуу</h5>
+      <a href="#sabaktar">Сабактар</a>
+      <a href="#grammatika">Грамматика</a>
+      <a href="#sozduk">Сөздүк</a>
+      <a href="#testter">Тесттер</a>
+    </div>
+    <div>
+      <h5>Платформа</h5>
+      <a href="#oyundar">Оюндар</a>
+      <a href="#video">Видео</a>
+      <a href="#jangylyktar">Блог</a>
+      <a href="#kabinet">Кабинет</a>
+    </div>
+    <div>
+      <h5>Байланыш</h5>
+      <a href="mailto:salam@tunduk.kg">salam@tunduk.kg</a>
+      <a href="tel:+996700000000">+996 700 00 00 00</a>
+      <a href="#">Купуялуулук саясаты</a>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>© 2026 Тунду. Бардык укуктар корголгон.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
